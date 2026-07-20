@@ -1,0 +1,19 @@
+# Temporary files
+*.swp
+*.swo
+*.tmp
+*~
+
+# Backup files
+*.bak
+
+# Logs
+*.log
+
+# Secrets and machine-specific environment files
+.env
+.env.*
+
+# OS metadata
+.DS_Store
+Thumbs.db
